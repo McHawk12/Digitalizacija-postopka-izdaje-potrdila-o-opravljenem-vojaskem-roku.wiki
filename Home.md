@@ -6,7 +6,7 @@ Uporabljeni so GitHub Issues, Projects, Labels in Milestones za upravljanje spre
 ## Vsebina prototipa
 - Prijava (SI-PASS / mobilna identiteta / kvalificirano potrdilo)
 - Cookie banner + nastavitve piškotkov
-- Izjava o zasebnosti (upravljavec, namen, kategorije podatkov, pravna podlaga, hrambe, pravice, DPO)
+- Izjava o zasebnosti (upravljalec, namen, kategorije podatkov, pravna podlaga, hrambe, pravice, DPO)
 - Oddaja vloge (Korak 1: osebni podatki iz evidenc; Korak 2: podatki o vojaški službi + seznanitev)
 - Pregled in oddaja
 - “Moje zahteve” (statusi, dopolnitve, prenos dokumenta)
